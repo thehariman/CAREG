@@ -1,0 +1,834 @@
+/* ==========================================================================
+   Thiranex Campus Ambassador Registration - Stylesheet
+   Mobile-first, corporate design (#0A2259 navy, #1F4FD8 blue, white surface)
+   ========================================================================== */
+
+:root {
+  --navy: #0A2259;
+  --blue: #1F4FD8;
+  --blue-hover: #173EB0;
+  --blue-soft: #EEF3FF;
+  --bg: #F4F7FB;
+  --surface: #FFFFFF;
+  --text: #1E293B;
+  --text-muted: #526075;
+  --border: #DCE3EE;
+  --border-focus: #1F4FD8;
+  --danger: #DC2626;
+  --danger-bg: #FEF2F2;
+  --success: #15803D;
+  --success-bg: #F0FDF4;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 2px 10px rgba(10, 34, 89, 0.06);
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--bg);
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ==========================================================================
+   Header
+   ========================================================================== */
+.site-header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.brand-logo {
+  height: 44px;
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.logo-fallback {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--navy);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.header-titles {
+  flex: 1;
+  min-width: 220px;
+}
+
+.program-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--blue);
+  background: var(--blue-soft);
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+
+.header-titles h1 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* ==========================================================================
+   Sticky Progress Bar
+   ========================================================================== */
+.progress-bar-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.progress-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--surface);
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.step-item.is-active {
+  color: var(--navy);
+}
+
+.step-item.is-active .step-num {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #FFFFFF;
+}
+
+.step-item.is-done {
+  color: var(--success);
+}
+
+.step-item.is-done .step-num {
+  background: var(--success);
+  border-color: var(--success);
+  color: #FFFFFF;
+}
+
+.step-connector {
+  flex: 1;
+  height: 2px;
+  background: var(--border);
+  min-width: 10px;
+}
+
+/* ==========================================================================
+   Main Content & Cards
+   ========================================================================== */
+.main-content {
+  padding-top: 20px;
+  padding-bottom: 36px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px 16px;
+  margin-bottom: 20px;
+}
+
+.section-header {
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--blue);
+  margin-bottom: 4px;
+}
+
+.section-header h2 {
+  margin: 0 0 4px;
+  font-size: 19px;
+  color: var(--navy);
+}
+
+.section-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Form Inputs
+   ========================================================================== */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.req {
+  color: var(--danger);
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="url"] {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  font-family: inherit;
+  font-size: 16px; /* Prevents iOS auto-zoom */
+  color: var(--text);
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgba(31, 79, 216, 0.14);
+}
+
+input.is-invalid {
+  border-color: var(--danger);
+  background-color: #FFFBFB;
+}
+
+input.is-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+
+.input-prefix-wrap {
+  display: flex;
+  align-items: stretch;
+}
+
+.input-prefix {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--navy);
+  background: #F1F5F9;
+  border: 1.5px solid var(--border);
+  border-right: none;
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.input-prefix-wrap input {
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.field-hint {
+  margin-top: 5px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.error-msg {
+  margin: 5px 0 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--danger);
+  min-height: 18px;
+}
+
+.error-msg:empty {
+  display: none;
+}
+
+/* ==========================================================================
+   Rules Cards & Custom Checkboxes (min 44px tap targets)
+   ========================================================================== */
+.master-rule-box {
+  margin-bottom: 14px;
+}
+
+.checkbox-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.checkbox-card:hover {
+  border-color: #B6C6E3;
+}
+
+.checkbox-card input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.custom-checkbox {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  margin-top: 1px;
+  border: 2px solid #94A3B8;
+  border-radius: 6px;
+  background: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.checkbox-card input[type="checkbox"]:focus-visible + .custom-checkbox {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.checkbox-card input[type="checkbox"]:checked + .custom-checkbox {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.checkbox-card input[type="checkbox"]:checked + .custom-checkbox::after {
+  content: "";
+  width: 6px;
+  height: 11px;
+  border: solid #FFFFFF;
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg) translate(-1px, -1px);
+}
+
+.checkbox-card.is-checked {
+  border-color: #93B0F5;
+  background-color: #F7FAFF;
+}
+
+.master-checkbox-label {
+  background-color: var(--blue-soft);
+  border-color: #BFD2FA;
+}
+
+.master-checkbox-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.master-checkbox-text strong {
+  color: var(--navy);
+  font-size: 15px;
+}
+
+.master-checkbox-text small {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.rules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rule-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rule-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.rule-num {
+  color: var(--blue);
+}
+
+.rule-desc {
+  font-size: 14px;
+  color: var(--text);
+}
+
+/* ==========================================================================
+   Signature Pad
+   ========================================================================== */
+.sig-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.sig-label-row label {
+  margin-bottom: 0;
+}
+
+.btn-text {
+  background: none;
+  border: none;
+  color: var(--blue);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0 8px;
+  cursor: pointer;
+}
+
+.btn-text:hover {
+  text-decoration: underline;
+}
+
+.signature-pad-wrap {
+  position: relative;
+  width: 100%;
+  height: 170px;
+  border: 1.5px dashed #94A3B8;
+  border-radius: var(--radius-sm);
+  background: #FAFCFF;
+  overflow: hidden;
+  touch-action: none; /* Prevent scrolling while drawing */
+}
+
+.signature-pad-wrap.is-signed {
+  border-style: solid;
+  border-color: var(--blue);
+  background: #FFFFFF;
+}
+
+.signature-pad-wrap.is-invalid {
+  border-color: var(--danger);
+}
+
+#signatureCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.sig-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #94A3B8;
+  pointer-events: none;
+}
+
+.signature-pad-wrap.is-signed .sig-placeholder {
+  display: none;
+}
+
+/* ==========================================================================
+   IST Timestamp & Declaration
+   ========================================================================== */
+.ist-timestamp-box {
+  margin: 16px 0;
+  padding: 12px 14px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.ist-label {
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.ist-value {
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.declaration-card {
+  margin-top: 8px;
+  background: #F8FAFC;
+}
+
+.declaration-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+/* ==========================================================================
+   Buttons & Submit Area
+   ========================================================================== */
+.submit-error-banner {
+  margin-top: 16px;
+  padding: 14px;
+  background: var(--danger-bg);
+  border: 1px solid #FECACA;
+  border-radius: var(--radius-sm);
+  color: #991B1B;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.submit-error-banner[hidden] {
+  display: none;
+}
+
+.error-banner-content p {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+
+.submit-area {
+  margin-top: 20px;
+}
+
+.submit-checklist-hint {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.btn-primary {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 20px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  color: #FFFFFF;
+  background: var(--blue);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--blue-hover);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-primary:disabled {
+  background: #94A3B8;
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+.btn-secondary {
+  min-height: 44px;
+  padding: 10px 18px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  background: #FFFFFF;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #F8FAFC;
+}
+
+.btn-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #FFFFFF;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+.btn-spinner[hidden] {
+  display: none;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==========================================================================
+   Success Screen
+   ========================================================================== */
+.success-section {
+  text-align: center;
+  padding: 32px 20px;
+}
+
+.success-section[hidden] {
+  display: none;
+}
+
+.success-tick-wrap {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 16px;
+}
+
+.success-tick-svg {
+  width: 72px;
+  height: 72px;
+}
+
+.tick-circle {
+  stroke: var(--success);
+  stroke-width: 3;
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  animation: drawStroke 0.55s ease forwards;
+}
+
+.tick-check {
+  stroke: var(--success);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: drawStroke 0.35s 0.45s ease forwards;
+}
+
+@keyframes drawStroke {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.success-section h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: var(--navy);
+}
+
+.success-subtitle {
+  margin: 0 0 22px;
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.unique-id-box {
+  background: var(--blue-soft);
+  border: 1.5px solid #BFD2FA;
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  margin-bottom: 18px;
+}
+
+.id-caption {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--blue);
+  margin-bottom: 8px;
+}
+
+.id-display-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.id-display-row strong {
+  font-size: 28px;
+  letter-spacing: 0.04em;
+  color: var(--navy);
+}
+
+.btn-copy {
+  min-height: 44px;
+  padding: 8px 16px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: var(--navy);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.btn-copy:hover {
+  background: #143685;
+}
+
+.copy-feedback {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--success);
+  min-height: 18px;
+}
+
+.success-note {
+  margin: 0 auto 22px;
+  max-width: 500px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.success-actions {
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  text-align: center;
+  padding: 16px 0 28px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Tablet & Desktop)
+   ========================================================================== */
+@media (min-width: 640px) {
+  .header-titles h1 {
+    font-size: 21px;
+  }
+
+  .step-item {
+    font-size: 13px;
+  }
+
+  .card {
+    padding: 28px;
+  }
+
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-group.full-width {
+    grid-column: 1 / -1;
+  }
+}

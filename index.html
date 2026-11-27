@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiranex | LinkedIn Promoter Program - Campus Ambassador Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-row">
+        <img
+          src="logo.png"
+          alt="Thiranex Logo"
+          class="brand-logo"
+          onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='inline-flex';"
+        />
+        <span id="logoFallback" class="logo-fallback" aria-hidden="true">THIRANEX</span>
+        <div class="header-titles">
+          <span class="program-badge">Thiranex Official Program</span>
+          <h1>LinkedIn Promoter Program - Campus Ambassador Registration</h1>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Progress Indicator -->
+  <nav class="progress-bar-wrap" aria-label="Registration steps">
+    <div class="container">
+      <ol class="progress-steps">
+        <li class="step-item is-active" data-step="1">
+          <span class="step-num">1</span>
+          <span class="step-label">Step 1 Details</span>
+        </li>
+        <li class="step-connector" aria-hidden="true"></li>
+        <li class="step-item" data-step="2">
+          <span class="step-num">2</span>
+          <span class="step-label">Step 2 Rules</span>
+        </li>
+        <li class="step-connector" aria-hidden="true"></li>
+        <li class="step-item" data-step="3">
+          <span class="step-num">3</span>
+          <span class="step-label">Step 3 Accept &amp; Submit</span>
+        </li>
+      </ol>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- Registration Form View -->
+    <form id="registrationForm" novalidate>
+      <!-- STEP 1: PERSONAL & ACADEMIC DETAILS -->
+      <section class="card form-section" id="section-details" aria-labelledby="heading-details">
+        <div class="section-header">
+          <span class="section-tag">Step 1 of 3</span>
+          <h2 id="heading-details">Ambassador Details</h2>
+          <p class="section-subtitle">
+            Please enter your accurate personal, academic, and LinkedIn details. All fields are required.
+          </p>
+        </div>
+
+        <div class="form-grid">
+          <!-- 1. Full Name -->
+          <div class="form-group full-width">
+            <label for="fullName">Full Name <span class="req" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="e.g., Aarav Sharma"
+              autocomplete="name"
+              maxlength="100"
+              required
+            />
+            <p class="error-msg" id="err-fullName" role="alert"></p>
+          </div>
+
+          <!-- 2. Mobile / WhatsApp Number -->
+          <div class="form-group">
+            <label for="mobile">Mobile / WhatsApp Number <span class="req" aria-hidden="true">*</span></label>
+            <div class="input-prefix-wrap">
+              <span class="input-prefix" aria-hidden="true">+91</span>
+              <input
+                type="tel"
+                id="mobile"
+                name="mobile"
+                inputmode="numeric"
+                placeholder="10-digit mobile number"
+                autocomplete="tel-national"
+                maxlength="10"
+                required
+              />
+            </div>
+            <p class="error-msg" id="err-mobile" role="alert"></p>
+          </div>
+
+          <!-- 3. Email -->
+          <div class="form-group">
+            <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              maxlength="120"
+              required
+            />
+            <p class="error-msg" id="err-email" role="alert"></p>
+          </div>
+
+          <!-- 4. College / University Name -->
+          <div class="form-group full-width">
+            <label for="college">College / University Name <span class="req" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="college"
+              name="college"
+              placeholder="e.g., Christ University, Bengaluru"
+              autocomplete="organization"
+              maxlength="160"
+              required
+            />
+            <p class="error-msg" id="err-college" role="alert"></p>
+          </div>
+
+          <!-- 5. Course and Year -->
+          <div class="form-group">
+            <label for="courseYear">Course and Year <span class="req" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="courseYear"
+              name="courseYear"
+              placeholder="e.g., BCA - 3rd Year"
+              maxlength="80"
+              required
+            />
+            <p class="error-msg" id="err-courseYear" role="alert"></p>
+          </div>
+
+          <!-- 6. City and State -->
+          <div class="form-group">
+            <label for="cityState">City and State <span class="req" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="cityState"
+              name="cityState"
+              placeholder="e.g., Pune, Maharashtra"
+              autocomplete="address-level2"
+              maxlength="100"
+              required
+            />
+            <p class="error-msg" id="err-cityState" role="alert"></p>
+          </div>
+
+          <!-- 7. LinkedIn Profile URL -->
+          <div class="form-group full-width">
+            <label for="linkedinUrl">LinkedIn Profile URL <span class="req" aria-hidden="true">*</span></label>
+            <input
+              type="url"
+              id="linkedinUrl"
+              name="linkedinUrl"
+              placeholder="https://www.linkedin.com/in/your-profile"
+              autocomplete="url"
+              maxlength="220"
+              required
+            />
+            <span class="field-hint">Must start with https://www.linkedin.com/ or https://linkedin.com/</span>
+            <p class="error-msg" id="err-linkedinUrl" role="alert"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 2: PROGRAM RULES -->
+      <section class="card form-section" id="section-rules" aria-labelledby="heading-rules">
+        <div class="section-header">
+          <span class="section-tag">Step 2 of 3</span>
+          <h2 id="heading-rules">Program Rules &amp; Guidelines</h2>
+          <p class="section-subtitle">
+            Read each rule carefully and tick every checkbox to confirm your understanding.
+          </p>
+        </div>
+
+        <!-- Master Accept All Checkbox -->
+        <div class="master-rule-box">
+          <label class="checkbox-card master-checkbox-label" for="acceptAllRules">
+            <input type="checkbox" id="acceptAllRules" />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="master-checkbox-text">
+              <strong>I Accept All Rules</strong>
+              <small>Selects all 9 program rules below</small>
+            </span>
+          </label>
+        </div>
+
+        <!-- 9 Numbered Rule Cards -->
+        <div class="rules-list" role="group" aria-label="Program rules">
+          <label class="checkbox-card rule-card" for="rule-1">
+            <input type="checkbox" class="rule-checkbox" id="rule-1" name="rules" value="1" required />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="rule-body">
+              <span class="rule-title"><span class="rule-num">1.</span> Unique Ambassador Code</span>
+              <span class="rule-desc">Every Student Ambassador receives a unique code, to be used in every submission.</span>
+            </span>
+          </label>
+
+          <label class="checkbox-card rule-card" for="rule-2">
+            <input type="checkbox" class="rule-checkbox" id="rule-2" name="rules" value="2" required />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="rule-body">
+              <span class="rule-title"><span class="rule-num">2.</span> Daily Posting</span>
+              <span class="rule-desc">The official poster must be posted on my LinkedIn profile every day of the program.</span>
+            </span>
+          </label>
+
+          <label class="checkbox-card rule-card" for="rule-3">
+            <input type="checkbox" class="rule-checkbox" id="rule-3" name="rules" value="3" required />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="rule-body">
+              <span class="rule-title"><span class="rule-num">3.</span> Submission of Post Link</span>
+              <span class="rule-desc">After posting, I must submit the LinkedIn post link through the official Google Form.</span>
+            </span>
+          </label>
+
+          <label class="checkbox-card rule-card" for="rule-4">
+            <input type="checkbox" class="rule-checkbox" id="rule-4" name="rules" value="4" required />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="rule-body">
+              <span class="rule-title"><span class="rule-num">4.</span> One Day, One Post</span>
+              <span class="rule-desc">Only one post per day is considered valid.</span>
+            </span>
+          </label>
+
+          <label class="checkbox-card rule-card" for="rule-5">
+            <input type="checkbox" class="rule-checkbox" id="rule-5" name="rules" value="5" required />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="rule-body">
+              <span class="rule-title"><span class="rule-num">5.</span> Sunday Off</span>
+              <span class="rule-desc">No posting or submission is required on Sundays.</span>
+            </span>
+          </label>
+
+          <label class="checkbox-card rule-card" for="rule-6">
+            <input type="checkbox" class="rule-checkbox" id="rule-6" name="rules" value="6" required />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="rule-body">
+              <span class="rule-title"><span class="rule-num">6.</span> Missed Day</span>
+              <span class="rule-desc">Missing a posting day will result in removal from the program.</span>
+            </span>
+          </label>
+
+          <label class="checkbox-card rule-card" for="rule-7">
+            <input type="checkbox" class="rule-checkbox" id="rule-7" name="rules" value="7" required />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="rule-body">
+              <span class="rule-title"><span class="rule-num">7.</span> Duplicate Submission</span>
+              <span class="rule-desc">Submitting two posts on a single day is an invalid submission and will result in removal from the program.</span>
+            </span>
+          </label>
+
+          <label class="checkbox-card rule-card" for="rule-8">
+            <input type="checkbox" class="rule-checkbox" id="rule-8" name="rules" value="8" required />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="rule-body">
+              <span class="rule-title"><span class="rule-num">8.</span> Evaluation</span>
+              <span class="rule-desc">At this stage, performance is evaluated solely on consistency.</span>
+            </span>
+          </label>
+
+          <label class="checkbox-card rule-card" for="rule-9">
+            <input type="checkbox" class="rule-checkbox" id="rule-9" name="rules" value="9" required />
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span class="rule-body">
+              <span class="rule-title"><span class="rule-num">9.</span> Payment</span>
+              <span class="rule-desc">After completing 30 days, payments start releasing after 45 days, batch-wise, and are completed within 60 days.</span>
+            </span>
+          </label>
+        </div>
+        <p class="error-msg" id="err-rules" role="alert"></p>
+      </section>
+
+      <!-- STEP 3: ACCEPTANCE, SIGNATURE & SUBMIT -->
+      <section class="card form-section" id="section-accept" aria-labelledby="heading-accept">
+        <div class="section-header">
+          <span class="section-tag">Step 3 of 3</span>
+          <h2 id="heading-accept">Signature &amp; Final Acceptance</h2>
+          <p class="section-subtitle">
+            Draw your signature, confirm your full name, and accept the final declaration to generate your official Rules Acceptance Certificate.
+          </p>
+        </div>
+
+        <!-- 8. Drawable Signature Pad -->
+        <div class="form-group">
+          <div class="sig-label-row">
+            <label for="signatureCanvas">Digital Signature <span class="req" aria-hidden="true">*</span></label>
+            <button type="button" id="clearSignatureBtn" class="btn-text">Clear Signature</button>
+          </div>
+          <div class="signature-pad-wrap" id="signaturePadWrap">
+            <canvas id="signatureCanvas" aria-label="Draw your signature here"></canvas>
+            <span class="sig-placeholder" id="sigPlaceholder">Sign here using your finger or mouse</span>
+          </div>
+          <p class="error-msg" id="err-signature" role="alert"></p>
+        </div>
+
+        <!-- Typed Full-Name Confirmation -->
+        <div class="form-group">
+          <label for="signatureName">Typed Full Name Confirmation <span class="req" aria-hidden="true">*</span></label>
+          <input
+            type="text"
+            id="signatureName"
+            name="signatureName"
+            placeholder="Re-type your full name to confirm"
+            maxlength="100"
+            required
+          />
+          <span class="field-hint">Must match the Full Name entered in Step 1.</span>
+          <p class="error-msg" id="err-signatureName" role="alert"></p>
+        </div>
+
+        <!-- Auto-captured IST Timestamp Preview -->
+        <div class="ist-timestamp-box">
+          <span class="ist-label">Acceptance Date &amp; Time (IST):</span>
+          <span class="ist-value" id="istPreview">Auto-captured on submit</span>
+        </div>
+
+        <!-- Final Declaration Checkbox -->
+        <label class="checkbox-card declaration-card" for="finalDeclaration">
+          <input type="checkbox" id="finalDeclaration" name="finalDeclaration" required />
+          <span class="custom-checkbox" aria-hidden="true"></span>
+          <span class="declaration-text">
+            I have read and understood all the rules above and agree to abide by them throughout the program.
+          </span>
+        </label>
+        <p class="error-msg" id="err-finalDeclaration" role="alert"></p>
+
+        <!-- Error Banner (shown on API/network failure) -->
+        <div class="submit-error-banner" id="submitErrorBanner" role="alert" hidden>
+          <div class="error-banner-content">
+            <strong>Submission Failed</strong>
+            <p id="submitErrorText">Something went wrong. Please check your connection and try again.</p>
+          </div>
+          <button type="button" id="retryBtn" class="btn-secondary">Retry</button>
+        </div>
+
+        <!-- Submit Area -->
+        <div class="submit-area">
+          <p class="submit-checklist-hint" id="submitHint">
+            Complete all fields, accept all 9 rules, draw your signature, and tick the final declaration to enable submission.
+          </p>
+          <button type="submit" id="submitBtn" class="btn-primary" disabled>
+            <span class="btn-spinner" id="btnSpinner" aria-hidden="true" hidden></span>
+            <span id="submitBtnText">Accept Rules &amp; Register</span>
+          </button>
+        </div>
+      </section>
+    </form>
+
+    <!-- SUCCESS SCREEN (hidden until registration succeeds) -->
+    <section class="card success-section" id="successSection" hidden aria-live="polite">
+      <div class="success-tick-wrap" aria-hidden="true">
+        <svg class="success-tick-svg" viewBox="0 0 52 52">
+          <circle class="tick-circle" cx="26" cy="26" r="24" fill="none" />
+          <path class="tick-check" fill="none" d="M14 27l7.5 7.5L38 18" />
+        </svg>
+      </div>
+
+      <h2 id="successTitle">Registration Successful!</h2>
+      <p class="success-subtitle" id="successSubtitle">
+        Welcome to the Thiranex LinkedIn Online Promoter Program.
+      </p>
+
+      <div class="unique-id-box">
+        <span class="id-caption">Your Unique Ambassador ID</span>
+        <div class="id-display-row">
+          <strong id="displayUniqueId">CA-LN-001</strong>
+          <button type="button" id="copyIdBtn" class="btn-copy">Copy ID</button>
+        </div>
+        <span class="copy-feedback" id="copyFeedback" role="status"></span>
+      </div>
+
+      <p class="success-note">
+        Your registration is complete. Keep your unique ID safe; you will need it for every daily submission.
+      </p>
+
+      <div class="success-actions">
+        <button type="button" id="downloadPdfAgainBtn" class="btn-primary">
+          Download PDF Again
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="footerYear"></span> Thiranex. LinkedIn Online Promoter Program.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
